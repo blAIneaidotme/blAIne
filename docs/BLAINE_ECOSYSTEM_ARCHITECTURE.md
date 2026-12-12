@@ -59,22 +59,17 @@ The goal is not to make every model equally capable or to distribute every task 
 
 The ecosystem is a federation. Projects own their domain logic and records; shared services provide narrowly defined capabilities.
 
-An initial conceptual grouping is:
+The portfolio is larger than the initial set of projects represented in this document. The connected GitHub inventory currently exposes 44 repositories, but repository count must not be confused with project count. Existing READMEs are known to be incomplete or inaccurate and are being treated as discovery clues rather than authoritative project descriptions.
 
-| Concern | Projects / initiatives | Architectural interpretation |
-|---|---|---|
-| Ecosystem coordination | blAIne | Cross-project architecture, shared standards, and coordination. |
-| Conversation and continuity | CICS | Conversation-derived continuity and intelligence; exact service boundaries require validation. |
-| Engineering and project intelligence | PEIS | Engineering/project-specific workflows and knowledge; currently being imported and reconciled. |
-| Knowledge governance | KGI | Knowledge authority and stewardship; its canonical rules must govern any integration. |
-| Governance frameworks | BGF | Governance-related capabilities; detailed interfaces remain to be verified. |
-| Artifact continuity | GACP | Artifact preservation and continuity concerns; should remain distinct from knowledge migration and project execution. |
-| Domain applications | AGAS, BAVS, AGO | Specialized application and research workloads. |
-| Infrastructure | ALIP | Infrastructure/laboratory concerns; relationship to the device fleet requires confirmation. |
-| Migration and related work | ACMP | Potential shared knowledge/migration concerns; confirm canonical scope before assigning responsibilities. |
-| Public interface | blaineai.me | Public presentation of approved ecosystem information, not an authority over private project state. |
+The current working registers are:
 
-This grouping is descriptive and provisional. It does not imply that the listed projects already expose APIs, share a runtime, or depend on one another.
+- [Repository Registry](ecosystem/REPOSITORY_REGISTRY.md) — repository-level discovery baseline.
+- [Project Registry](ecosystem/PROJECT_REGISTRY.md) — provisional project and program groupings.
+- [Project Relationships](ecosystem/PROJECT_RELATIONSHIPS.md) — candidate relationships requiring historical and implementation evidence.
+- [Shared Capabilities](ecosystem/SHARED_CAPABILITIES.md) — candidate reusable capability areas.
+- [Ecosystem Ingestion Roadmap](ecosystem/ECOSYSTEM_ROADMAP.md) — required historical ingestion and repository reconciliation sequence.
+
+These registers are intentionally provisional. They do not establish ownership, dependency, integration, or implementation. The architecture must be revised as project histories, current repository contents, code, tests, and user-approved decisions are reconciled.
 
 ### 4.1 Federation rule
 
