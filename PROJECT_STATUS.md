@@ -6,130 +6,78 @@
 
 ## Executive status
 
-The blAIne repository has been created as the coordination point for ecosystem-level architecture and work that crosses individual project boundaries.
+The blAIne repository is the coordination point for ecosystem-level architecture and cross-project work. The portfolio discovery effort has now established an initial inventory of 44 repositories visible through the connected GitHub installation and created an ecosystem documentation structure for project ingestion and reconciliation.
 
-The initial documentation baseline is being established. The first major planned engineering initiative is a distributed, multi-model orchestration architecture using a small fleet of existing devices. At present, this is an architectural and experimental direction—not a completed orchestration platform.
+This is a discovery and organization milestone only. It does not mean the projects have been fully ingested, their READMEs are accurate, their relationships are verified, or the ecosystem architecture is complete.
 
-## Confirmed starting points
-
-The following items are grounded in the current project discussion:
-
-- The user is importing the PEIS project and continuing work on CICS.
-- Other projects—including KGI, AGAS, BGF, GACP, BAVS, ALIP, ACMP, and AGO—have requirements or ideas that may cross project boundaries.
-- A Qwen3 32B model has successfully produced tokens through the existing “junkyard supercomputer” setup. This is an initial local-inference proof point.
-- The proposed device fleet includes a Steam Deck, an XPS laptop, a Pixel phone, and a Samsung S21+.
-- The proposed direction is to use the Steam Deck as the primary inference/orchestration machine initially, while evaluating suitable models for the other devices.
-- Model selection is intended to follow the needs and architecture of the consuming project and task, constrained by each device's actual capabilities.
-
-These statements describe the reported starting point. They are not substitutes for benchmark records, configuration inventories, or repeatable acceptance tests.
+The user has explicitly stated that existing READMEs are not reliable as final project descriptions. They provide useful clues about the kinds of work the ecosystem is intended to support, but must be evaluated against historical conversations and current repository evidence before being corrected.
 
 ## Current repository state
 
-| Area | Status | Notes |
+| Area | Status | Evidence / notes |
 |---|---|---|
-| GitHub repository | Created | Public repository; default branch is `main`. |
-| README | Initial baseline committed | Defines purpose, scope, principles, and ecosystem orientation. |
-| Ecosystem architecture | Initial specification being established | See `docs/BLAINE_ECOSYSTEM_ARCHITECTURE.md`. |
-| Multi-model orchestration | Planned / design phase | No orchestrator implementation is claimed. |
+| GitHub repository | Created | Public repository; default branch `main`. |
+| Ecosystem README | Initial orientation updated | Now points to the portfolio registries and ingestion roadmap; still requires revision after portfolio ingestion. |
+| Ecosystem architecture | Foundational proposal | Existing architecture is provisional and must be reconciled against ingested projects. |
+| Repository inventory | Initial discovery baseline created | 44 repositories returned by connected installation search; completeness across all accessible GitHub repositories still needs reconciliation. |
+| Project registry | Provisional baseline created | Groupings are navigation aids, not final project identities or ownership decisions. |
+| Relationship register | Candidate hypotheses recorded | No candidate relationship is promoted to a confirmed dependency or integration. |
+| Shared capability register | Candidate capability domains recorded | No shared service ownership or implementation is declared. |
+| Historical ingestion | Not complete | Project conversations and decisions must be reviewed in manageable batches. |
+| README correction | Pending ingestion | Existing READMEs are not treated as authoritative; correction follows evidence review. |
+| Multi-model orchestration | Planned / design phase | No complete orchestrator implementation is claimed. |
 | Device inventory | Incomplete | Hardware and operating environments need to be documented and measured. |
 | Model inventory | Incomplete | Exact model files, quantizations, runtimes, and device assignments need verification. |
-| Shared service contracts | Not established | Must be designed with project owners and canonical repository documentation. |
+| Shared service contracts | Not established | Must be designed with project owners and canonical repository evidence. |
 | Cross-project integration | Not established as a unified system | Candidate relationships require repository-level validation. |
 | Automated tests / CI | Not yet established | No implementation or CI readiness is claimed. |
 
-## Ecosystem projects in scope
+## Ecosystem documentation structure
 
-The initial ecosystem review and planning discussions identify these projects and initiatives:
+- [Repository Registry](docs/ecosystem/REPOSITORY_REGISTRY.md)
+- [Project Registry](docs/ecosystem/PROJECT_REGISTRY.md)
+- [Project Relationships](docs/ecosystem/PROJECT_RELATIONSHIPS.md)
+- [Shared Capabilities](docs/ecosystem/SHARED_CAPABILITIES.md)
+- [Ecosystem Ingestion Roadmap](docs/ecosystem/ECOSYSTEM_ROADMAP.md)
+- [Ecosystem Architecture](docs/BLAINE_ECOSYSTEM_ARCHITECTURE.md)
 
-- PEIS
-- CICS
-- KGI
-- blaineai.me
-- AGAS
-- BGF
-- GACP
-- BAVS
-- ALIP
-- ACMP
-- AGO
+## Ingestion and reconciliation method
 
-This is an initial coordination list, not a complete repository inventory. The user has indicated that the number of repositories exceeds the number of projects currently represented in the project list. Additional repositories and relationships remain to be catalogued.
+For each project, the required sequence is:
 
-Project purpose, ownership, dependencies, and integration readiness must be taken from each project's canonical documentation. Do not infer implementation status from a project name or from an ecosystem-level diagram.
+1. Identify all repositories and component/archive repositories that may belong to it.
+2. Read the relevant exported historical conversations and recover the user's original intent, approved decisions, corrections, reversals, and unresolved questions.
+3. Inspect the current repository contents, README, status documents, architecture, specifications, code, tests, and Git history as appropriate.
+4. Compare historical intent with current implementation; distinguish proposals, attempts, completed work, and verified results.
+5. Identify missing artifacts discussed historically but never preserved in the repository.
+6. Establish project ownership, repository mapping, dependencies, and possible shared capabilities.
+7. Correct the README and status documentation based on evidence, then review the changes.
+
+A README review alone is not project ingestion. A rewritten README is not proof of implementation. Historical statements are not implementation evidence unless corroborated by current repository artifacts or reproducible results.
+
+## Initial portfolio scope
+
+The current repository register contains 44 discovered repositories. The project register groups them provisionally across human capability and institutional research; knowledge, continuity, retrieval, and artifact governance; governance and operations; research infrastructure; gaming and simulation; creative technology and communication; and public identity.
+
+The authoritative working list is [REPOSITORY_REGISTRY.md](docs/ecosystem/REPOSITORY_REGISTRY.md). Project groupings are in [PROJECT_REGISTRY.md](docs/ecosystem/PROJECT_REGISTRY.md). These records must be updated as ingestion reveals additional projects, repository lineages, component relationships, or incorrect assumptions.
+
+## Multi-model orchestration
+
+Multi-model orchestration remains an important ecosystem initiative, but it is not the entirety of blAIne. The proposed direction is to coordinate specialized models and execution nodes according to task requirements, project permissions, hardware constraints, and measured capabilities.
+
+The previously recorded Qwen3 32B token-generation test is an initial proof point, not evidence of a complete, reliable, or production-ready multi-node orchestration platform. Device/model inventories, reproducible measurements, task contracts, security boundaries, and validation remain outstanding.
 
 ## Immediate priorities
 
-### 1. Establish the ecosystem baseline
-
-- Reconcile the complete repository inventory against the project inventory.
-- Read and compare the canonical README and status documentation for each in-scope project.
-- Identify project ownership, responsibilities, dependencies, and existing interfaces.
-- Separate implemented integrations from proposed relationships.
-- Record unresolved naming and scope questions rather than silently resolving them by assumption.
-
-### 2. Inventory the compute fleet
-
-For each device, record:
-
-- Hardware model and CPU/GPU/NPU capabilities where applicable.
-- RAM, storage, operating system, and available runtime environments.
-- Network interfaces and expected connectivity.
-- Power, thermal, and mobility constraints.
-- Supported inference runtimes and model formats.
-- Measured model load time, memory use, throughput, latency, and stability.
-
-The Steam Deck is the proposed primary node, not yet a proven optimal choice for every orchestration role.
-
-### 3. Inventory and benchmark models
-
-For each candidate model, record:
-
-- Exact model identifier and source.
-- Parameter count, architecture, context length, and supported modalities.
-- Quantization and on-disk size.
-- Runtime and configuration.
-- Minimum and observed memory requirements.
-- Performance on representative tasks.
-- Quality and reliability results.
-- License and operational constraints.
-
-Do not select a device/model pairing solely from parameter count or advertised benchmark scores.
-
-### 4. Specify the orchestration contracts
-
-Define a model-agnostic task request and response, capability descriptions, node registration and health, scheduling decisions, cancellation, timeout and retry behavior, result validation, and provenance.
-
-### 5. Validate with a narrow experiment
-
-Start with one primary host and one additional execution node. Use a bounded workload, capture measurements and failures, and establish acceptance criteria before expanding to the full device fleet.
-
-## Risks and open questions
-
-- The actual compute capacity and thermal behavior of each device are not yet documented here.
-- The successful Qwen3 32B token-generation test needs a reproducible record: exact model/quantization, runtime, host configuration, settings, and measured performance.
-- Mobile devices may have significant constraints around memory, background execution, thermal throttling, power, and network reliability.
-- The Steam Deck may be a useful primary host, but its suitability must be established by workload-specific measurements.
-- Project-specific data and permissions must not flow between systems merely because they share an orchestrator.
-- A model producing an answer must not be confused with a project validating or accepting that answer.
-- The full list of repositories and the canonical scope of every project remain to be reconciled.
-
-## Definition of the next meaningful milestone
-
-The next milestone is **Architecture and Inventory Baseline Complete**, requiring:
-
-1. A reconciled project/repository register.
-2. A verified device inventory.
-3. A verified model/runtime inventory.
-4. Initial task capability definitions.
-5. A documented orchestration request/response contract.
-6. Explicit trust, authorization, and data-boundary rules.
-7. A small, measurable prototype plan with acceptance criteria.
-
-No milestone should be marked complete without linked evidence.
+1. Continue historical ingestion and repository reconciliation in manageable batches.
+2. Correct project identities and repository mappings as evidence is recovered.
+3. Update each project's README only after its history and current repository state have been examined.
+4. Recover missing historical artifacts and place them in their appropriate owning repositories.
+5. Confirm cross-project relationships and capability ownership rather than inferring them from README language.
+6. Revise the blAIne ecosystem architecture after the portfolio has been ingested.
+7. Continue device/model inventory and orchestration design without prematurely forcing project integration.
 
 ## Status discipline
-
-Use these distinctions consistently:
 
 - **Implemented:** Code or configuration exists in the owning repository.
 - **Tested:** A reproducible test or experiment has been executed and its result recorded.
@@ -138,4 +86,4 @@ Use these distinctions consistently:
 - **Blocked:** A specific dependency or unresolved issue prevents progress.
 - **Unknown:** Available evidence is insufficient to make a reliable claim.
 
-This status document is intentionally conservative. It records the known starting point without presenting future architecture as completed functionality.
+No ecosystem milestone should be marked complete without linked evidence. Discovery, ingestion, repository reconciliation, README correction, implementation, and validation are separate activities.
