@@ -24,25 +24,19 @@ blAIne is best understood as a federation of specialized projects rather than a 
 - **Traceability:** Work should retain provenance: the task, context references, model and runtime used, outputs, validation, and decisions.
 - **Incremental integration:** Architectural relationships are proposals until verified against the relevant repositories and implementations.
 
-## Projects and related work
+## Ecosystem portfolio
 
-The ecosystem currently includes or is coordinating work across the following repositories and initiatives:
+The portfolio is larger than the initial project list previously represented here. The connected GitHub inventory currently exposes 44 repositories. That count is a discovery baseline, not a claim that there are 44 independent projects.
 
-| Project | Ecosystem relationship |
-|---|---|
-| PEIS | Engineering and project intelligence work; currently being imported and reconciled. |
-| CICS | Conversation intelligence and continuity work; also informs cross-project requirements. |
-| KGI | Knowledge governance; its precise interfaces and authority boundaries require dedicated architectural review. |
-| AGAS | Public accountability and related domain-specific work. |
-| BGF | Governance framework work. |
-| GACP | Governed artifact continuity and preservation. |
-| BAVS | Audio/visual and creative production work. |
-| ALIP | Infrastructure and laboratory-oriented work. |
-| ACMP | A project with knowledge and migration-related integration considerations; scope must be confirmed from its canonical documentation. |
-| AGO | A separate project whose integration requirements must be established from its canonical documentation. |
-| blaineai.me | Public-facing presentation of the broader work and ecosystem. |
+The repository register records the discovered repositories and visibility. The project register contains provisional groupings for ingestion; neither register should be treated as final project truth. Existing READMEs are known to be incomplete or inaccurate and will be evaluated and corrected after historical conversation ingestion and repository-level verification.
 
-This list is not a declaration that all projects are integrated, operational, or dependent on a central platform. Project names and responsibilities should be reconciled against their canonical READMEs and status documents before interfaces are treated as authoritative.
+- [Repository Registry](docs/ecosystem/REPOSITORY_REGISTRY.md) — discovered repository inventory.
+- [Project Registry](docs/ecosystem/PROJECT_REGISTRY.md) — provisional project and program map.
+- [Project Relationships](docs/ecosystem/PROJECT_RELATIONSHIPS.md) — candidate relationships awaiting evidence.
+- [Shared Capabilities](docs/ecosystem/SHARED_CAPABILITIES.md) — candidate cross-project capability areas.
+- [Ecosystem Ingestion Roadmap](docs/ecosystem/ECOSYSTEM_ROADMAP.md) — historical ingestion, repository reconciliation, README correction, and completion gates.
+
+The categories and relationships are deliberately provisional. A repository is not automatically a standalone project, a component, or a shared service because of its name or README. Historical decisions, current files, code, tests, and explicit user corrections must be reconciled before those classifications become authoritative.
 
 ## Multi-model orchestration
 
