@@ -11,7 +11,7 @@ This directory is an evidence archive, not an approval register. Each model's or
 | 1 | ChatGPT (GPT-6.2) | [Original ecosystem finding](chatgpt/original_ecosystem_finding.md) | Recorded |
 | 2 | Qwen3 | [Original submission](qwen3/original_submission.md) · [ChatGPT evaluation](chatgpt/qwen3_assessment.md) | Original and independent evaluation recorded |
 | 3 | Voxtral Small 1.0 | [Original submission](voxtral_small_1_0/original_submission.md) · [ChatGPT evaluation](chatgpt/voxtral_small_1_0_assessment.md) | Original and independent evaluation recorded |
-| 4 | Model 4 | Not yet received | Pending |
+| 4 | Grok 4.1 Fast (Non-Reasoning) | [Original submission](grok/4_1_fast_non_reasoning/original_submission.md) · [ChatGPT evaluation](chatgpt/grok_4_1_fast_assessment.md) | Original and independent evaluation recorded |
 | 5 | Model 5 | Not yet received | Pending |
 
 The model names and sequence should be updated when the actual submissions are received and their provenance is established. Do not infer a model's identity from an inconsistent footer or document label.
