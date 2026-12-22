@@ -8,8 +8,8 @@ This directory is an evidence archive, not an approval register. Each model's or
 
 | Sequence | Model | Artifact | Status |
 |---:|---|---|---|
-| 1 | ChatGPT (GPT-6.2) | [Original ecosystem finding](chatgpt/original_ecosystem_finding.md) | Initial finding recorded |
-| 2 | Qwen3 | Not yet archived | Evaluation exists in conversation; awaiting separate artifact |
+| 1 | ChatGPT (GPT-6.2) | [Original ecosystem finding](chatgpt/original_ecosystem_finding.md) | Recorded |
+| 2 | Qwen3 | [Original submission](qwen3/original_submission.md) · [ChatGPT evaluation](chatgpt/qwen3_assessment.md) | Original and independent evaluation recorded |
 | 3 | Model 3 | Not yet received | Pending |
 | 4 | Model 4 | Not yet received | Pending |
 | 5 | Model 5 | Not yet received | Pending |
@@ -40,7 +40,7 @@ For each model, preserve at minimum:
 2. **Evaluation** — independent assessment of merit, compatibility with existing projects, evidence, feasibility, challenges, risks, missed opportunities, and recommendations.
 3. **Follow-up artifacts**, when useful — focused technical questions, evidence checks, or revised proposals. These must not replace the original submission or evaluation.
 
-The ChatGPT directory begins with an original ecosystem finding rather than a response to another model. Its later evaluation of other models belongs in separate artifacts and must not be conflated with that initial finding.
+The ChatGPT directory contains its original ecosystem finding and separate critical evaluations of other models. Each evaluation is authored by ChatGPT and must not be conflated with the other model's original submission.
 
 ## Evaluation method
 
