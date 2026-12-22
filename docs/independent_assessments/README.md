@@ -70,3 +70,12 @@ Codex should inspect the relevant repositories, documentation, source, tests, an
 ## Evidence and limitations
 
 The initial ChatGPT finding is explicitly provisional. It was produced from the repository inventory, selected documents and historical context available at the time; it is not a completed audit of every raw chat or every repository. Its evidence limitations are recorded in the finding itself. Later discoveries should be added as dated evidence or follow-up artifacts, not silently backfilled as if they had been known originally.
+
+## Cross-examination round
+
+The nine-submission cohort has been reconciled into a working disagreement register and a reusable prompt for independent model cross-examination:
+
+- [Comparative reconciliation and disagreement register v0.1](comparative_reconciliation_v0.1.md) — convergence, 14 major disputes, provisional synthesis, unresolved questions, and instructions for the challenge round.
+- [Model cross-examination command v1](cross_examination_command_v1.md) — the same structured command to provide to each model with the original submissions, evaluations, and reconciliation document.
+
+These are working artifacts, not approved architecture. Each model must challenge the synthesis and the other submissions, including its own prior position. Claude Haiku 4.5's current archived response remains preliminary; its full A–J assessment is outstanding and must not be represented as already completed.
