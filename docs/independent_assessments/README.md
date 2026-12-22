@@ -10,7 +10,7 @@ This directory is an evidence archive, not an approval register. Each model's or
 |---:|---|---|---|
 | 1 | ChatGPT (GPT-6.2) | [Original ecosystem finding](chatgpt/original_ecosystem_finding.md) | Recorded |
 | 2 | Qwen3 | [Original submission](qwen3/original_submission.md) · [ChatGPT evaluation](chatgpt/qwen3_assessment.md) | Original and independent evaluation recorded |
-| 3 | Model 3 | Not yet received | Pending |
+| 3 | Voxtral Small 1.0 | [Original submission](voxtral_small_1_0/original_submission.md) · [ChatGPT evaluation](chatgpt/voxtral_small_1_0_assessment.md) | Original and independent evaluation recorded |
 | 4 | Model 4 | Not yet received | Pending |
 | 5 | Model 5 | Not yet received | Pending |
 
