@@ -79,3 +79,5 @@ The nine-submission cohort has been reconciled into a working disagreement regis
 - [Model cross-examination command v1](cross_examination_command_v1.md) — the same structured command to provide to each model with the original submissions, evaluations, and reconciliation document.
 
 These are working artifacts, not approved architecture. Each model must challenge the synthesis and the other submissions, including its own prior position. Claude Haiku 4.5's current archived response remains preliminary; its full A–J assessment is outstanding and must not be represented as already completed.
+
+- [Nine-model cross-examination handoff](NINE_MODEL_CROSS_EXAMINATION_HANDOFF.md) — complete reusable packet instructions, fixed cohort, source manifest, identical model command, first/second-round procedure, and response preservation guidance.
