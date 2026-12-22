@@ -15,6 +15,7 @@ This directory is an evidence archive, not an approval register. Each model's or
 | 5 | Grok 4.1 Fast (Reasoning) | [Original submission](grok/4_1_fast_reasoning/original_submission.md) · [ChatGPT evaluation](chatgpt/grok_4_1_fast_reasoning_assessment.md) | Original and independent evaluation recorded |
 | 6 | GPT-6.1 Sol | [Original submission](gpt/6_1_sol/original_submission.md) · [ChatGPT evaluation](chatgpt/gpt_6_1_sol_assessment.md) | Original and independent evaluation recorded |
 | 7 | GPT-5.4 mini | [Original submission](gpt/5_4_mini/original_submission.md) · [ChatGPT evaluation](chatgpt/gpt_5_4_mini_assessment.md) | Original and independent evaluation recorded |
+| 8 | Claude Haiku 4.5 | [Original submission](claude/haiku_4_5/original_submission.md) · [ChatGPT evaluation](chatgpt/claude_haiku_4_5_assessment.md) | Preliminary response archived; full A–J assessment requested |
 
 The model names and sequence should be updated when the actual submissions are received and their provenance is established. Do not infer a model's identity from an inconsistent footer or document label.
 
