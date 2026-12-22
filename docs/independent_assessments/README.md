@@ -12,13 +12,13 @@ This directory is an evidence archive, not an approval register. Each model's or
 | 2 | Qwen3 | [Original submission](qwen3/original_submission.md) · [ChatGPT evaluation](chatgpt/qwen3_assessment.md) | Original and independent evaluation recorded |
 | 3 | Voxtral Small 1.0 | [Original submission](voxtral_small_1_0/original_submission.md) · [ChatGPT evaluation](chatgpt/voxtral_small_1_0_assessment.md) | Original and independent evaluation recorded |
 | 4 | Grok 4.1 Fast (Non-Reasoning) | [Original submission](grok/4_1_fast_non_reasoning/original_submission.md) · [ChatGPT evaluation](chatgpt/grok_4_1_fast_assessment.md) | Original and independent evaluation recorded |
-| 5 | Model 5 | Not yet received | Pending |
+| 5 | Grok 4.1 Fast (Reasoning) | [Original submission](grok/4_1_fast_reasoning/original_submission.md) · [ChatGPT evaluation](chatgpt/grok_4_1_fast_reasoning_assessment.md) | Original and independent evaluation recorded |
 
 The model names and sequence should be updated when the actual submissions are received and their provenance is established. Do not infer a model's identity from an inconsistent footer or document label.
 
 ## Directory convention
 
-Create one directory per model when its submission is received:
+Create one parent directory per model family when useful (for example, `grok/`), with a separate child directory for each distinct model/configuration. Keep each original submission in its corresponding child directory:
 
 ```text
 docs/independent_assessments/
@@ -37,7 +37,7 @@ docs/independent_assessments/
 For each model, preserve at minimum:
 
 1. **Original submission** — faithful copy of the model's response, with provenance and any extraction/formatting caveats.
-2. **Evaluation** — independent assessment of merit, compatibility with existing projects, evidence, feasibility, challenges, risks, missed opportunities, and recommendations.
+2. **Evaluation** — independent assessment stored under `chatgpt/`, with a filename identifying the model and configuration; assess merit, compatibility with existing projects, evidence, feasibility, challenges, risks, missed opportunities, and recommendations.
 3. **Follow-up artifacts**, when useful — focused technical questions, evidence checks, or revised proposals. These must not replace the original submission or evaluation.
 
 The ChatGPT directory contains its original ecosystem finding and separate critical evaluations of other models. Each evaluation is authored by ChatGPT and must not be conflated with the other model's original submission.
