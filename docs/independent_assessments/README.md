@@ -1,0 +1,68 @@
+# Independent Model Assessments
+
+**Purpose:** Preserve independent architectural assessments of the blAIne ecosystem so they can be compared, challenged, and reconciled later against repository and historical evidence.
+
+This directory is an evidence archive, not an approval register. Each model's original submission and the subsequent evaluation of that submission must remain distinguishable. Do not silently rewrite an earlier assessment to reflect later consensus.
+
+## Assessment sequence
+
+| Sequence | Model | Artifact | Status |
+|---:|---|---|---|
+| 1 | ChatGPT (GPT-6.2) | [Original ecosystem finding](chatgpt/original_ecosystem_finding.md) | Initial finding recorded |
+| 2 | Qwen3 | Not yet archived | Evaluation exists in conversation; awaiting separate artifact |
+| 3 | Model 3 | Not yet received | Pending |
+| 4 | Model 4 | Not yet received | Pending |
+| 5 | Model 5 | Not yet received | Pending |
+
+The model names and sequence should be updated when the actual submissions are received and their provenance is established. Do not infer a model's identity from an inconsistent footer or document label.
+
+## Directory convention
+
+Create one directory per model when its submission is received:
+
+```text
+docs/independent_assessments/
+├── README.md
+├── chatgpt/
+│   └── original_ecosystem_finding.md
+├── qwen3/
+│   ├── original_submission.md
+│   └── evaluation.md
+├── <model_03>/
+│   ├── original_submission.md
+│   └── evaluation.md
+└── ...
+```
+
+For each model, preserve at minimum:
+
+1. **Original submission** — faithful copy of the model's response, with provenance and any extraction/formatting caveats.
+2. **Evaluation** — independent assessment of merit, compatibility with existing projects, evidence, feasibility, challenges, risks, missed opportunities, and recommendations.
+3. **Follow-up artifacts**, when useful — focused technical questions, evidence checks, or revised proposals. These must not replace the original submission or evaluation.
+
+The ChatGPT directory begins with an original ecosystem finding rather than a response to another model. Its later evaluation of other models belongs in separate artifacts and must not be conflated with that initial finding.
+
+## Evaluation method
+
+Assess each submission on its own merits before comparative synthesis:
+
+- Soundness and usefulness of ideas.
+- Fit with existing project purposes, ownership, authority, and boundaries.
+- Compatibility with implemented capabilities and current repository evidence.
+- Feasibility, dependencies, operational cost, and complexity.
+- Assumptions, unsupported claims, and evidence gaps.
+- Risks, failure modes, and unintended coupling.
+- Missed opportunities and genuinely novel contributions.
+- Recommendations to retain, investigate, modify, or reject.
+
+Distinguish facts, approved intentions, proposals, model interpretations, and reviewer recommendations. Similarity between projects is not proof that they should be merged. A proposed interface is not an implemented integration. Model agreement is not proof of correctness.
+
+## Comparative reconciliation
+
+After all intended independent submissions are preserved and evaluated, create a separate comparative synthesis. It should identify convergence, disagreement, unique contributions, evidence needed to resolve disputes, and conclusions that survive repository-level verification.
+
+Codex should inspect the relevant repositories, documentation, source, tests, and Git history before turning comparative recommendations into an implementation plan. The ecosystem owner retains final decision authority.
+
+## Evidence and limitations
+
+The initial ChatGPT finding is explicitly provisional. It was produced from the repository inventory, selected documents and historical context available at the time; it is not a completed audit of every raw chat or every repository. Its evidence limitations are recorded in the finding itself. Later discoveries should be added as dated evidence or follow-up artifacts, not silently backfilled as if they had been known originally.
