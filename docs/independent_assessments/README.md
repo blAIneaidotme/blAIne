@@ -15,7 +15,7 @@ This directory is an evidence archive, not an approval register. Each model's or
 | 5 | Grok 4.1 Fast (Reasoning) | [Original submission](grok/4_1_fast_reasoning/original_submission.md) · [ChatGPT evaluation](chatgpt/grok_4_1_fast_reasoning_assessment.md) | Original and independent evaluation recorded |
 | 6 | GPT-6.1 Sol | [Original submission](gpt/6_1_sol/original_submission.md) · [ChatGPT evaluation](chatgpt/gpt_6_1_sol_assessment.md) | Original and independent evaluation recorded |
 | 7 | GPT-5.4 mini | [Original submission](gpt/5_4_mini/original_submission.md) · [ChatGPT evaluation](chatgpt/gpt_5_4_mini_assessment.md) | Original and independent evaluation recorded |
-| 8 | Claude Haiku 4.5 | [Original submission](claude/haiku_4_5/original_submission.md) · [ChatGPT evaluation](chatgpt/claude_haiku_4_5_assessment.md) | Preliminary response archived; full A–J assessment requested | 
+| 8 | Claude Haiku 4.5 | [Preliminary original submission](claude/haiku_4_5/original_submission.md) · [ChatGPT preliminary evaluation](chatgpt/claude_haiku_4_5_preliminary_evaluation.md) | Preliminary response and evaluation recorded; full A–J assessment still outstanding | 
 | 9 | Gemini 3 Flash | [Original submission](gemini/3_flash/original_submission.md) · [ChatGPT evaluation](chatgpt/gemini_3_flash_assessment.md) | Original and independent evaluation recorded |
 
 The model names and sequence should be updated when the actual submissions are received and their provenance is established. Do not infer a model's identity from an inconsistent footer or document label.
@@ -78,6 +78,8 @@ The initial ChatGPT finding is explicitly provisional. It was produced from the 
 | Gemini 3 Flash | [Cross-examination response](gemini/3_flash/cross_examination_round1.md) | [ChatGPT evaluation](chatgpt/gemini_3_flash_cross_examination_evaluation.md) |
 
 The original Gemini response is preserved verbatim from the conversation upload. The evaluation is a separate reviewer-authored artifact. Neither constitutes an approved architectural decision.
+
+Claude Haiku 4.5's preliminary evidence-scope clarification was already archived as its original submission. Its matching follow-up evaluation is [here](chatgpt/claude_haiku_4_5_preliminary_evaluation.md). This is not the requested A–J assessment; that remains outstanding.
 
 ## Cross-examination round
 
