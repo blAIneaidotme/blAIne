@@ -1,0 +1,35 @@
+# Incremental Historical Reconciliation
+
+Version 1.0 — 2026-12-23. Working process standard for the blAIne ecosystem; not an architecture approval.
+
+## Purpose
+Reconstruct project evolution from conversations and artifacts exceeding a single session's reading capacity, without losing unresolved ideas or mistaking historical proposals for current decisions. Git synchronization is a prerequisite, not conceptual reconciliation.
+
+## Repository layout
+Each participating project maintains reconciliation/PROTOCOL.md, SOURCE_REGISTER.md, PROGRESS.md, TIMELINE.md, batches/BATCH-NNN.md and synthesis/{IDEA_REGISTER,DECISION_EVOLUTION,ARTIFACT_RECONCILIATION,CURRENT_STATE}.md. Create synthesis files when needed. Keep work on a focused documentation branch until reviewed.
+
+## Process
+1. Pin the source revision. Inventory all conversation exports across accounts, artifacts and implementation evidence. Assign stable source IDs and record paths, hashes, sizes, dates and coverage. Markdown and raw JSON are representations of the same conversation, not separate sources.
+2. Establish approximate chronology using actual message timestamps and metadata, distinguishing export dates and referenced event dates. Preserve overlapping threads and uncertain ordering.
+3. Group chronologically adjacent or related sources into adaptive batches. Begin with two to five ordinary transcripts where capacity permits; split oversized transcripts at message boundaries into contiguous tracked ranges. Size by text volume and density, not file count. Read all turns in scope, not merely keyword matches. Use raw JSON for chronology, completeness and discrepancies; examine raw-only material when relevant.
+4. Write a permanent batch record before proceeding. Record source IDs, exact ranges, dates and confidence, timeline placement, user intentions, explicit decisions, proposals, implementation claims, verification evidence, contradictions, unresolved ideas, dependencies and follow-up sources. Give significant findings stable IDs and source pointers. Separate user statements from assistant interpretations.
+5. Commit the batch record, updated coverage register, timeline and progress cursor together. A new session resumes from these records and relevant earlier findings. Reopen original evidence when necessary; do not reread the entire corpus routinely. Never mark truncated or unread ranges complete.
+6. After full conversation coverage, consolidate the timeline, idea register and decision evolution. Preserve original, revised, superseded and unresolved ideas with rationale. Identify contradictions and owner decisions needed. Audit coverage against the pinned inventory.
+7. Reconcile artifacts and implementation against historical findings. Classify proposed, approved, implemented, offline-verified, live-verified, superseded and unknown separately. A chat assertion alone is not implementation evidence. Check actual code, tests, contracts and evidence records as applicable.
+8. Produce a current-state synthesis, then draft canonical README and PROJECT_STATUS updates. README explains purpose, architecture and boundaries; PROJECT_STATUS records actual progress, verification, blockers and authorized next work. Review with owner before canonical integration.
+
+## Batch template
+- Batch ID and pinned revision
+- Source IDs, paths, exact ranges and coverage status
+- Date range, confidence and timeline placement
+- Chronological findings (stable IDs and source pointers)
+- User intentions, decisions, proposals and implementation claims
+- Evidence and verification limits
+- Contradictions, supersession candidates and unresolved ideas
+- Cross-batch dependencies and next cursor
+
+## Completion gates
+Every inventoried conversation has complete recorded coverage or an explicitly disclosed blocker; all significant findings trace to sources; timeline and decision evolution are consolidated; artifacts and implementation are reconciled; canonical documentation is reviewed. Newly discovered sources are registered without silently changing the baseline. No reconciliation activity authorizes new gameplay, governance or implementation scope.
+
+## Pilot
+CompAInion Game Substrate: [project-specific protocol](https://github.com/blAIneaidotme/compAInion-game_substrate/blob/2f15d7526386d971cc8e3fb8d6a65bfcb5ebd561/reconciliation/PROTOCOL.md). Initial inventory: 39 conversations at source revision b4a1e59b248c129e2c641921c3db92007fe360c9. The method is initialized; its full pilot execution has not yet been validated.
