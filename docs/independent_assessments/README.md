@@ -76,6 +76,7 @@ The initial ChatGPT finding is explicitly provisional. It was produced from the 
 | Model | Round 1 original response | ChatGPT critical evaluation |
 |---|---|---|
 | Gemini 3 Flash | [Cross-examination response](gemini/3_flash/cross_examination_round1.md) | [ChatGPT evaluation](chatgpt/gemini_3_flash_cross_examination_evaluation.md) |
+| ChatGPT GPT-6.2 | [Cross-examination response](chatgpt/cross_examination_round1_response.md) | [Critical evaluation](chatgpt/cross_examination_round1_evaluation.md) |
 
 The original Gemini response is preserved verbatim from the conversation upload. The evaluation is a separate reviewer-authored artifact. Neither constitutes an approved architectural decision.
 
@@ -91,3 +92,6 @@ The nine-submission cohort has been reconciled into a working disagreement regis
 These are working artifacts, not approved architecture. Each model must challenge the synthesis and the other submissions, including its own prior position. Claude Haiku 4.5's full A–J assessment and separate evaluation are now archived. Its preliminary clarification remains a distinct historical artifact.
 
 - [Nine-model cross-examination handoff](NINE_MODEL_CROSS_EXAMINATION_HANDOFF.md) — complete reusable packet instructions, fixed cohort, source manifest, identical model command, first/second-round procedure, and response preservation guidance.
+
+
+The ChatGPT GPT-6.2 cross-examination response and its separate critical evaluation are preserved at [response](chatgpt/cross_examination_round1_response.md) and [evaluation](chatgpt/cross_examination_round1_evaluation.md). The response's four-core preference remains unapproved; its interoperability, security, scalability, and human-capability questions are retained for further investigation.
