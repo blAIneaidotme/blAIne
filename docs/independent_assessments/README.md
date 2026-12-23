@@ -78,6 +78,7 @@ The initial ChatGPT finding is explicitly provisional. It was produced from the 
 | Gemini 3 Flash | [Cross-examination response](gemini/3_flash/cross_examination_round1.md) | [ChatGPT evaluation](chatgpt/gemini_3_flash_cross_examination_evaluation.md) |
 | ChatGPT GPT-6.2 | [Cross-examination response](chatgpt/cross_examination_round1_response.md) | [Critical evaluation](chatgpt/cross_examination_round1_evaluation.md) |
 | GPT-6.1 Sol | [Round 1 cross-examination response](gpt/6_1_sol/cross_examination_round1.md) | [ChatGPT critical evaluation](chatgpt/gpt_6_1_sol_cross_examination_evaluation.md) |
+| Grok 4.1 Fast (Non-Reasoning) | [Round 1 cross-examination response](grok/4_1_fast_non_reasoning/cross_examination_round1.md) | [ChatGPT critical evaluation](chatgpt/grok_4_1_fast_non_reasoning_cross_examination_evaluation.md) |
 
 The original Gemini response is preserved verbatim from the conversation upload. The evaluation is a separate reviewer-authored artifact. Neither constitutes an approved architectural decision.
 
@@ -99,3 +100,6 @@ The ChatGPT GPT-6.2 cross-examination response and its separate critical evaluat
 
 
 GPT-6.1 Sol's round-one cross-examination response is preserved at [gpt/6_1_sol/cross_examination_round1.md](gpt/6_1_sol/cross_examination_round1.md). Its separate ChatGPT evaluation is [here](chatgpt/gpt_6_1_sol_cross_examination_evaluation.md). The submission's GES proposal and boundary distinctions are retained for investigation; no architectural proposal is approved by the evaluation.
+
+
+Grok 4.1 Fast (Non-Reasoning)'s round-one cross-examination response is preserved at [grok/4_1_fast_non_reasoning/cross_examination_round1.md](grok/4_1_fast_non_reasoning/cross_examination_round1.md), with its separate [ChatGPT critical evaluation](chatgpt/grok_4_1_fast_non_reasoning_cross_examination_evaluation.md). The review retains its shared-contract/optional-service refinement, first-class conversation proposal, and abstention-provenance idea while correcting its misreadings of the comparative reconciliation and other models' positions.
