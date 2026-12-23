@@ -77,6 +77,7 @@ The initial ChatGPT finding is explicitly provisional. It was produced from the 
 |---|---|---|
 | Gemini 3 Flash | [Cross-examination response](gemini/3_flash/cross_examination_round1.md) | [ChatGPT evaluation](chatgpt/gemini_3_flash_cross_examination_evaluation.md) |
 | ChatGPT GPT-6.2 | [Cross-examination response](chatgpt/cross_examination_round1_response.md) | [Critical evaluation](chatgpt/cross_examination_round1_evaluation.md) |
+| GPT-6.1 Sol | [Round 1 cross-examination response](gpt/6_1_sol/cross_examination_round1.md) | [ChatGPT critical evaluation](chatgpt/gpt_6_1_sol_cross_examination_evaluation.md) |
 
 The original Gemini response is preserved verbatim from the conversation upload. The evaluation is a separate reviewer-authored artifact. Neither constitutes an approved architectural decision.
 
@@ -95,3 +96,6 @@ These are working artifacts, not approved architecture. Each model must challeng
 
 
 The ChatGPT GPT-6.2 cross-examination response and its separate critical evaluation are preserved at [response](chatgpt/cross_examination_round1_response.md) and [evaluation](chatgpt/cross_examination_round1_evaluation.md). The response's four-core preference remains unapproved; its interoperability, security, scalability, and human-capability questions are retained for further investigation.
+
+
+GPT-6.1 Sol's round-one cross-examination response is preserved at [gpt/6_1_sol/cross_examination_round1.md](gpt/6_1_sol/cross_examination_round1.md). Its separate ChatGPT evaluation is [here](chatgpt/gpt_6_1_sol_cross_examination_evaluation.md). The submission's GES proposal and boundary distinctions are retained for investigation; no architectural proposal is approved by the evaluation.
