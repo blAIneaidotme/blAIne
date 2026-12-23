@@ -1,6 +1,6 @@
 # Incremental Historical Reconciliation
 
-Version 1.0 — 2026-12-23. Working process standard for the blAIne ecosystem; not an architecture approval.
+Version 1.1 — 2026-12-23. Working process standard for the blAIne ecosystem; not an architecture approval.
 
 ## Purpose
 Reconstruct project evolution from conversations and artifacts exceeding a single session's reading capacity, without losing unresolved ideas or mistaking historical proposals for current decisions. Git synchronization is a prerequisite, not conceptual reconciliation.
@@ -33,3 +33,6 @@ Every inventoried conversation has complete recorded coverage or an explicitly d
 
 ## Pilot
 CompAInion Game Substrate: [project-specific protocol](https://github.com/blAIneaidotme/compAInion-game_substrate/blob/2f15d7526386d971cc8e3fb8d6a65bfcb5ebd561/reconciliation/PROTOCOL.md). Initial inventory: 39 conversations at source revision b4a1e59b248c129e2c641921c3db92007fe360c9. The method is initialized; its full pilot execution has not yet been validated.
+
+## Continuous execution and resumption
+Once the owner authorizes reconciliation, execute successive batches in the same session without intermediate permission. After each committed checkpoint, provide a concise progress update and immediately continue with the next batch while execution capacity remains. Maximize reliable reading coverage per batch; do not impose an arbitrary small line limit. Stop only on completion, actual execution limits, or a blocker requiring owner intervention. On a new turn, a simple 'continue' resumes from PROGRESS.md without reauthorization. Report exact coverage and any limitations; never imply background execution after the session ends. Final canonical integration remains subject to owner review.
