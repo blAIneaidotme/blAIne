@@ -71,6 +71,14 @@ Codex should inspect the relevant repositories, documentation, source, tests, an
 
 The initial ChatGPT finding is explicitly provisional. It was produced from the repository inventory, selected documents and historical context available at the time; it is not a completed audit of every raw chat or every repository. Its evidence limitations are recorded in the finding itself. Later discoveries should be added as dated evidence or follow-up artifacts, not silently backfilled as if they had been known originally.
 
+## Cross-examination responses
+
+| Model | Round 1 original response | ChatGPT critical evaluation |
+|---|---|---|
+| Gemini 3 Flash | [Cross-examination response](gemini/3_flash/cross_examination_round1.md) | [ChatGPT evaluation](chatgpt/gemini_3_flash_cross_examination_evaluation.md) |
+
+The original Gemini response is preserved verbatim from the conversation upload. The evaluation is a separate reviewer-authored artifact. Neither constitutes an approved architectural decision.
+
 ## Cross-examination round
 
 The nine-submission cohort has been reconciled into a working disagreement register and a reusable prompt for independent model cross-examination:
