@@ -15,7 +15,7 @@ This directory is an evidence archive, not an approval register. Each model's or
 | 5 | Grok 4.1 Fast (Reasoning) | [Original submission](grok/4_1_fast_reasoning/original_submission.md) · [ChatGPT evaluation](chatgpt/grok_4_1_fast_reasoning_assessment.md) | Original and independent evaluation recorded |
 | 6 | GPT-6.1 Sol | [Original submission](gpt/6_1_sol/original_submission.md) · [ChatGPT evaluation](chatgpt/gpt_6_1_sol_assessment.md) | Original and independent evaluation recorded |
 | 7 | GPT-5.4 mini | [Original submission](gpt/5_4_mini/original_submission.md) · [ChatGPT evaluation](chatgpt/gpt_5_4_mini_assessment.md) | Original and independent evaluation recorded |
-| 8 | Claude Haiku 4.5 | [Preliminary original submission](claude/haiku_4_5/original_submission.md) · [ChatGPT preliminary evaluation](chatgpt/claude_haiku_4_5_preliminary_evaluation.md) | Preliminary response and evaluation recorded; full A–J assessment still outstanding | 
+| 8 | Claude Haiku 4.5 | [Preliminary response](claude/haiku_4_5/original_submission.md) · [Full A–J assessment](claude/haiku_4_5/full_assessment.md) · [ChatGPT full-assessment evaluation](chatgpt/claude_haiku_4_5_full_assessment_evaluation.md) · [Preliminary evaluation](chatgpt/claude_haiku_4_5_preliminary_evaluation.md) | Preliminary and full submissions preserved; both evaluations recorded | 
 | 9 | Gemini 3 Flash | [Original submission](gemini/3_flash/original_submission.md) · [ChatGPT evaluation](chatgpt/gemini_3_flash_assessment.md) | Original and independent evaluation recorded |
 
 The model names and sequence should be updated when the actual submissions are received and their provenance is established. Do not infer a model's identity from an inconsistent footer or document label.
@@ -79,7 +79,7 @@ The initial ChatGPT finding is explicitly provisional. It was produced from the 
 
 The original Gemini response is preserved verbatim from the conversation upload. The evaluation is a separate reviewer-authored artifact. Neither constitutes an approved architectural decision.
 
-Claude Haiku 4.5's preliminary evidence-scope clarification was already archived as its original submission. Its matching follow-up evaluation is [here](chatgpt/claude_haiku_4_5_preliminary_evaluation.md). This is not the requested A–J assessment; that remains outstanding.
+Claude Haiku 4.5's preliminary evidence-scope clarification remains preserved separately. Its completed A–J assessment is [archived here](claude/haiku_4_5/full_assessment.md), with the independent [ChatGPT critical evaluation here](chatgpt/claude_haiku_4_5_full_assessment_evaluation.md). The preliminary response and its evaluation remain unchanged.
 
 ## Cross-examination round
 
@@ -88,6 +88,6 @@ The nine-submission cohort has been reconciled into a working disagreement regis
 - [Comparative reconciliation and disagreement register v0.1](comparative_reconciliation_v0.1.md) — convergence, 14 major disputes, provisional synthesis, unresolved questions, and instructions for the challenge round.
 - [Model cross-examination command v1](cross_examination_command_v1.md) — the same structured command to provide to each model with the original submissions, evaluations, and reconciliation document.
 
-These are working artifacts, not approved architecture. Each model must challenge the synthesis and the other submissions, including its own prior position. Claude Haiku 4.5's current archived response remains preliminary; its full A–J assessment is outstanding and must not be represented as already completed.
+These are working artifacts, not approved architecture. Each model must challenge the synthesis and the other submissions, including its own prior position. Claude Haiku 4.5's full A–J assessment and separate evaluation are now archived. Its preliminary clarification remains a distinct historical artifact.
 
 - [Nine-model cross-examination handoff](NINE_MODEL_CROSS_EXAMINATION_HANDOFF.md) — complete reusable packet instructions, fixed cohort, source manifest, identical model command, first/second-round procedure, and response preservation guidance.
